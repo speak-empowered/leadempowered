@@ -1,4 +1,5 @@
 [build]
+  command = "python3 -m pip install Pillow==11.3.0 && python3 scripts/optimize_images.py"
   publish = "."
 
 [build.processing.html]
