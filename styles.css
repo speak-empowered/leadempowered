@@ -230,3 +230,6 @@
 
 /* Mobile mountain hero: preserve the complete photographic composition */
 @media(max-width:850px){.hero.hero-mountain{padding:0 0 42px;background:#102b3a}.hero-mountain .hero-mountain-backdrop{position:relative;inset:auto;z-index:0;width:100%;aspect-ratio:3/2;overflow:hidden}.hero-mountain .hero-mountain-backdrop img{width:100%;height:100%;object-fit:cover;object-position:center center}.hero-mountain .hero-mountain-backdrop::after{background:linear-gradient(180deg,transparent 0%,transparent 78%,#102b3a 100%)}.hero-mountain .hero-shell{padding-top:18px}.hero-mountain .hero-copy-block{width:100%}}
+
+/* Mobile closing CTA: preserve the full team photograph */
+@media(max-width:850px){.cta.cta-team{padding:0 0 40px;background:#102b3a}.cta-team .cta-team-backdrop{position:relative;inset:auto;z-index:0;width:100%;aspect-ratio:1875/800;overflow:hidden}.cta-team .cta-team-backdrop img{width:100%;height:100%;object-fit:contain;object-position:center}.cta-team .cta-team-backdrop::after{background:linear-gradient(180deg,transparent 0%,transparent 78%,#102b3a 100%)}.cta-team .container{padding-top:18px}}
