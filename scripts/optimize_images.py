@@ -5,7 +5,7 @@ from PIL import Image, ImageOps
 
 root = Path(__file__).resolve().parent.parent
 targets = {'lead-empowered-hero-team.png': 1600, 'nathan-mitchell-new-headshot.png': 1000, 'LETV Canvas.png': 1400}
-for page in ('index.html', 'insights/index.html'):
+for page in ('index.html', 'insights/index.html', 'thank-you/index.html'):
     path = root / page
     def optimize(match):
         tag = match.group(0)
