@@ -1,13 +1,7 @@
 exports.handler = async function () {
   try {
-    const cacheBuster = Date.now();
-    const response = await fetch(`https://www.leadempowered.com/wp-json/wp/v2/posts?per_page=12&orderby=date&order=desc&_embed=1&_=${cacheBuster}`, {
-      cache: 'no-store',
-      headers: {
-        'Cache-Control': 'no-cache',
-        'Pragma': 'no-cache'
-      }
-    });
+    
+    const response = await fetch(`https://www.leadempowered.com/wp-json/wp/v2/posts?per_page=12&orderby=date&order=desc&_embed=1`);
 
     if (!response.ok) {
       return {
@@ -26,7 +20,7 @@ exports.handler = async function () {
       statusCode: 200,
       headers: {
         'content-type': 'application/json; charset=utf-8',
-        'cache-control': 'no-store, max-age=0, must-revalidate'
+        'cache-control': 'public, max-age=60, s-maxage=300'
       },
       body: JSON.stringify(posts)
     };
