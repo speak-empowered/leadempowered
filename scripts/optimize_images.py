@@ -10,7 +10,7 @@ for page in ('index.html', 'insights/index.html', 'thank-you/index.html'):
     def optimize(match):
         tag = match.group(0)
         src = re.search(r'src="(/assets/[^"]+)"', tag)
-        if not src:
+        if not src or src.group(1).lower().endswith('.svg'):
             return tag
         original = root / unquote(src.group(1).lstrip('/'))
         with Image.open(original) as raw:
