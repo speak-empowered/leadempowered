@@ -4,7 +4,7 @@ import re
 from PIL import Image, ImageOps
 
 root = Path(__file__).resolve().parent.parent
-targets = {'Smiling Couple in a Sunlit Office.png': 1200, 'Modern Curved Staircase Interior.png': 1800, 'lead-empowered-hero-team.png': 1600, 'nathan-mitchell-new-headshot.png': 1000, 'LETV Canvas.png': 1400}
+targets = {'lucas-clara-hvPB-UCAmmU-unsplash (4).jpg': 2000, 'Smiling Couple in a Sunlit Office.png': 1200, 'Modern Curved Staircase Interior.png': 1800, 'lead-empowered-hero-team.png': 1600, 'nathan-mitchell-new-headshot.png': 1000, 'LETV Canvas.png': 1400}
 for page in ('index.html', 'insights/index.html', 'thank-you/index.html'):
     path = root / page
     def optimize(match):
